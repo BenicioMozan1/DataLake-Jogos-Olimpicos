@@ -1,0 +1,45 @@
+{
+  "dataset_name": "historical_medals",
+  "description": "Historical Olympic medal tally (1896-2022) from Olympedia.",
+  "source": "Kaggle / Olympedia",
+  "generated_at": "2026-03-29T22:35:36.680010",
+  "row_count": 1807,
+  "columns": [
+    {
+      "name": "year",
+      "dtype": "int64"
+    },
+    {
+      "name": "edition",
+      "dtype": "str"
+    },
+    {
+      "name": "edition_id",
+      "dtype": "int64"
+    },
+    {
+      "name": "country",
+      "dtype": "str"
+    },
+    {
+      "name": "country_noc",
+      "dtype": "str"
+    },
+    {
+      "name": "gold",
+      "dtype": "int64"
+    },
+    {
+      "name": "silver",
+      "dtype": "int64"
+    },
+    {
+      "name": "bronze",
+      "dtype": "int64"
+    },
+    {
+      "name": "total",
+      "dtype": "int64"
+    }
+  ]
+}

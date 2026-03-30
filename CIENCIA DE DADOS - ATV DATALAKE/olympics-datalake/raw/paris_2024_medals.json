@@ -1,0 +1,37 @@
+{
+  "dataset_name": "paris_2024_medals",
+  "description": "Medal tally for the Paris 2024 Summer Olympics.",
+  "source": "Kaggle / Paris 2024 Olympics dataset",
+  "generated_at": "2026-03-29T22:35:36.682744",
+  "row_count": 92,
+  "columns": [
+    {
+      "name": "country_code",
+      "dtype": "str"
+    },
+    {
+      "name": "country",
+      "dtype": "str"
+    },
+    {
+      "name": "country_long",
+      "dtype": "str"
+    },
+    {
+      "name": "Gold Medal",
+      "dtype": "int64"
+    },
+    {
+      "name": "Silver Medal",
+      "dtype": "int64"
+    },
+    {
+      "name": "Bronze Medal",
+      "dtype": "int64"
+    },
+    {
+      "name": "Total",
+      "dtype": "int64"
+    }
+  ]
+}

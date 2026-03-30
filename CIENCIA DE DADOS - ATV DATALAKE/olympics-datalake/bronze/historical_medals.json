@@ -1,0 +1,49 @@
+{
+  "dataset_name": "historical_medals_bronze",
+  "description": "Cleaned historical medal tally (Intercalated 1906 removed, temporada column added).",
+  "source": "bronze layer — derived from raw/historical_medals.csv",
+  "generated_at": "2026-03-29T22:35:36.816772",
+  "row_count": 1789,
+  "columns": [
+    {
+      "name": "year",
+      "dtype": "int64"
+    },
+    {
+      "name": "edition",
+      "dtype": "str"
+    },
+    {
+      "name": "edition_id",
+      "dtype": "int64"
+    },
+    {
+      "name": "country",
+      "dtype": "str"
+    },
+    {
+      "name": "country_noc",
+      "dtype": "str"
+    },
+    {
+      "name": "gold",
+      "dtype": "int64"
+    },
+    {
+      "name": "silver",
+      "dtype": "int64"
+    },
+    {
+      "name": "bronze",
+      "dtype": "int64"
+    },
+    {
+      "name": "total",
+      "dtype": "int64"
+    },
+    {
+      "name": "temporada",
+      "dtype": "str"
+    }
+  ]
+}

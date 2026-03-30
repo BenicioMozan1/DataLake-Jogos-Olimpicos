@@ -1,0 +1,49 @@
+{
+  "dataset_name": "bronze_results",
+  "description": "FLAWED JOIN — Cartesian product of historical and 2024 data. DO NOT USE for analytics.",
+  "source": "bronze layer — flawed pd.merge() without keys",
+  "generated_at": "2026-03-29T22:35:36.857431",
+  "row_count": 0,
+  "columns": [
+    {
+      "name": "year",
+      "dtype": "int64"
+    },
+    {
+      "name": "edition",
+      "dtype": "str"
+    },
+    {
+      "name": "edition_id",
+      "dtype": "int64"
+    },
+    {
+      "name": "country",
+      "dtype": "str"
+    },
+    {
+      "name": "country_noc",
+      "dtype": "str"
+    },
+    {
+      "name": "gold",
+      "dtype": "int64"
+    },
+    {
+      "name": "silver",
+      "dtype": "int64"
+    },
+    {
+      "name": "bronze",
+      "dtype": "int64"
+    },
+    {
+      "name": "total",
+      "dtype": "int64"
+    },
+    {
+      "name": "temporada",
+      "dtype": "str"
+    }
+  ]
+}

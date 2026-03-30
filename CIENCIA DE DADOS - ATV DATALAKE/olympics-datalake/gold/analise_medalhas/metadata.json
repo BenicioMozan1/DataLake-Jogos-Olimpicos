@@ -1,0 +1,12 @@
+{
+  "analysis": "analise_medalhas",
+  "description": "Consolidated medal table per country/NOC across all Olympic editions (1896-2024).",
+  "generated_at": "2026-03-29T22:35:41.204612",
+  "assets": {
+    "medalhas_summary.csv": "Medal counts by country split by Summer, Winter, and Total.",
+    "plot_summer.png": "Horizontal bar chart — Top 50 countries by Summer medals.",
+    "plot_winter.png": "Horizontal bar chart — Top 50 countries by Winter medals.",
+    "plot_total.png": "Horizontal bar chart — Top 50 countries by combined medals."
+  },
+  "methodology": "Intercalated Games (1906) excluded. Equestrian 1956 counted as Summer. Paris 2024 data appended. Aggregation by country_noc with sum of gold, silver, bronze, total."
+}
